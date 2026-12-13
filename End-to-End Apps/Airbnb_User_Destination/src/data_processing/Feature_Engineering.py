@@ -7,7 +7,7 @@ df = pd.read_csv('https://raw.githubusercontent.com/MohammedAyanSyed/projects/re
                  'End-to-End%20Apps/Airbnb_User_Destination/data/processed/Cleaned.csv')
 
 # Removing ID column
-df.drop('id',axis=1,inplace=True)
+df.drop(['id','date_first_booking'],axis=1,inplace=True)
 
 # Account Year
 account_year = pd.to_datetime(df['date_account_created']).dt.year
