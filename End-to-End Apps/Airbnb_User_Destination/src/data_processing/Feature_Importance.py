@@ -21,7 +21,7 @@ sample_df = sample_df.drop(date_cols,axis=1)
 
 # Train-Test Slit
 X,y = sample_df.drop('country_destination',axis=1),sample_df['country_destination']
-Xtrain,Xtest,ytrain,ytest = train_test_split(X,y,train_size=0.9,random_state=20)
+Xtrain,Xtest,ytrain,ytest = train_test_split(X,y,train_size=0.9,random_state=20,stratify=y)
 
 # Target Encoding
 LE = LabelEncoder()
