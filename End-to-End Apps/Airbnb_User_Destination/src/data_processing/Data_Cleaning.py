@@ -14,10 +14,15 @@ nul_val = df.isnull().sum()
 dup_rows = df.duplicated().sum()
 df.drop_duplicates(inplace=True)
 
+# Dropping Columns
+df.drop(['id','date_first_booking'],axis=1,inplace=True)
+
+# Imputing Age with Median Age
+df['age'] = df['age'].fillna(df['age'].median())
+
 # Datatype Handling
 df['date_account_created'] = pd.to_datetime(df['date_account_created'],format='mixed',errors='coerce')
 df['timestamp_first_active'] = pd.to_datetime(df['timestamp_first_active'].astype(str),format='%Y%m%d%H%M%S')
-df['date_first_booking'] = pd.to_datetime(df['date_first_booking'],format='mixed',errors='coerce')
 
 # Columns Standardizing
 df.columns = (df.columns.str.lower().str.replace('[^a-z0-9]','_',regex=True).str.strip())
