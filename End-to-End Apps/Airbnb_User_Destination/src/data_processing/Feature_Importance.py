@@ -13,7 +13,7 @@ df = pd.read_csv('https://raw.githubusercontent.com/MohammedAyanSyed/projects/re
                  'Airbnb_User_Destination/data/processed/Airbnb_FE.csv')
 
 # Datetime Columns
-date_cols = ['date_account_created','timestamp_first_active','date_first_booking']
+date_cols = ['date_account_created','timestamp_first_active']
 
 # Sample DF
 sample_df = df.sample(n=10000,random_state=24)
