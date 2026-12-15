@@ -3,7 +3,8 @@ import numpy as np
 import pandas as pd
 
 # CSV File
-df = pd.read_csv('C:\\Users\\Mohammed Ayan Syed\\Downloads\\SupplyChain.csv',encoding='Latin')
+df = pd.read_csv('https://raw.githubusercontent.com/MohammedAyanSyed/projects/refs/heads/main'
+                 '/End-to-End%20Apps/Delivery_Delay/data/raw/SupplyChain.csv',encoding='Latin')
 
 # Null Check
 df.isnull().sum()
