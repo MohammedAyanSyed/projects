@@ -17,9 +17,9 @@ def preprocessing(a,b):
     SS = StandardScaler()
     freq = {}
     for col in o_cols:
-        freq = Xtrain.value_counts()
+        freq = Xtrain.value_counts().to_dict()
         Xtrain[col] = Xtrain[col].map(freq)
-        Xtest[col] = Xtest[col].map(freq)
+        Xtest[col] = Xtest[col].map(freq).fillna(0)
     for col in n_cols:
         Xtrain[[col]] = SS.fit_transform(Xtrain[[col]])
         Xtest[[col]] = SS.transform(Xtest[[col]])
