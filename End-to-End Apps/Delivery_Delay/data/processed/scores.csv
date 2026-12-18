@@ -1,0 +1,5 @@
+Metrics,score
+Accuracy_score,0.7147407489474851
+f1_score,0.6980916366194706
+recall_score,0.6014851485148515
+precison_score,0.8316686456659915
