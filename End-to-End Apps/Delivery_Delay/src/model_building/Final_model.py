@@ -49,3 +49,6 @@ scores = pd.DataFrame(
 )
 
 scores.to_csv('scores.csv',index=False)
+
+# Saving Model
+joblib.dump(meta_model,'../../artifacts/meta_model.pkl')
