@@ -1,0 +1,15 @@
+streamlit
+streamlit-option-menu
+graphviz
+pandas
+plotly
+sqlalchemy
+psycopg2-binary
+numpy
+scikit-learn
+xgboost
+pydantic
+fastapi
+lightgbm
+optuna
+joblib
