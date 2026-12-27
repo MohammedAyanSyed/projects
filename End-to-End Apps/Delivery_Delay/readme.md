@@ -32,8 +32,8 @@ The Late Delivery Risk Prediction project is an end-to-end machine learning appl
 - Performed feature engineering to create meaningful predictors.
 
 ### 📊 Exploratory Data Analysis (EDA)
-- Analyzed traffic patterns and congestion trends.
-- Identified relationships between features and congestion levels.
+- Analyzed delivery patterns and late delivery trends.
+- Identified relationships between features and late delivery riskdd.
 - Visualized key insights using charts and statistical summaries.
 
 ### ⚙️ Feature Engineering
