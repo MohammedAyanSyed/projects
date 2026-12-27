@@ -33,7 +33,7 @@ The Late Delivery Risk Prediction project is an end-to-end machine learning appl
 
 ### 📊 Exploratory Data Analysis (EDA)
 - Analyzed delivery patterns and late delivery trends.
-- Identified relationships between features and late delivery riskdd.
+- Identified relationships between features and late delivery risk.
 - Visualized key insights using charts and statistical summaries.
 
 ### ⚙️ Feature Engineering
