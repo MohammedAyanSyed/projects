@@ -44,7 +44,7 @@ p_score = precision_score(ytest,pred)
 scores = pd.DataFrame(
     {
         "Accuracy_score":[ac_score],'f1_score':[f_score],
-        'recall_score':[r_score],'precison_score':[p_score]
+        'recall_score':[r_score],'precision_score':[p_score]
     },index=['Stacking Model']
 )
 metrics = pd.read_csv('../../data/processed/model_metrics.csv', index_col=0)
