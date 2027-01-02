@@ -43,12 +43,13 @@ p_score = precision_score(ytest,pred)
 # Saving Metrics
 scores = pd.DataFrame(
     {
-        "Metrics":["Accuracy_score",'f1_score','recall_score','precison_score'],
-        "score" : [ac_score,f_score,r_score,p_score]
-    }
+        "Accuracy_score":[ac_score],'f1_score':[f_score],
+        'recall_score':[r_score],'precison_score':[p_score]
+    },index=['Stacking Model']
 )
-
-scores.to_csv('scores.csv',index=False)
+metrics = pd.read_csv('../../data/processed/model_metrics.csv', index_col=0)
+metrics = pd.concat([metrics,scores],axis=0)
+metrics.to_csv('../../data/processed/scores.csv',index=True,index_label='Model')
 
 # Saving Model
 joblib.dump(meta_model,'../../artifacts/meta_model.pkl')
